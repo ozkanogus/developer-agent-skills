@@ -1,0 +1,16 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*~
+
+# Miscellaneous
+*.log
+.env
+.env.local
+*.secret
+credentials/
